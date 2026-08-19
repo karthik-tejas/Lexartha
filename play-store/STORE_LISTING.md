@@ -56,9 +56,9 @@ dictionary, vocabulary, idioms, english learning, personal dictionary, word mean
 
 ## Contact details (you fill in)
 ```
-Email: [YOUR EMAIL]
-Website: [OPTIONAL — e.g. GitHub Pages URL for privacy policy]
-Privacy policy URL: [REQUIRED — host play-store/privacy-policy.html]
+Email: karthikvenkatesh.212@gmail.com
+Website: https://github.com/karthik-tejas/Lexartha
+Privacy policy URL: https://karthik-tejas.github.io/Lexartha/privacy-policy.html
 ```
 
 ## Content rating questionnaire tips

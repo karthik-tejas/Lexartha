@@ -422,7 +422,10 @@ async function lookupWiktionaryViaSearch(
   }
   const titles = (data.query?.search ?? [])
     .map((s) => s.title)
-    .filter((title) => /^[\x00-\x7F]+$/.test(title)) // prefer English/latin titles
+    .filter((title) => title.split('').every((c) => {
+      const code = c.charCodeAt(0)
+      return code >= 32 && code <= 126
+    }))
     .sort(
       (a, b) => scoreTitleMatch(query, b) - scoreTitleMatch(query, a),
     )
