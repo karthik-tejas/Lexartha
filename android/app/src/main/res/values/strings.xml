@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">LexArtha</string>
+    <string name="title_activity_main">LexArtha</string>
+    <string name="package_name">com.lexartha.dictionary</string>
+    <string name="custom_url_scheme">com.lexartha.dictionary</string>
+</resources>
