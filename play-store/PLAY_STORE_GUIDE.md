@@ -96,12 +96,12 @@ Work through each required section until the dashboard is green:
 | Section | What to enter |
 |---------|----------------|
 | **Privacy policy** | Your hosted `privacy-policy.html` URL |
-| **App access** | All functionality available without login |
+| **App access** | Login required — Google or email sign-in (see `AUTH_SETUP.md`) |
 | **Ads** | No, app does not contain ads |
 | **Content rating** | Start questionnaire → Education / Reference style answers |
 | **Target audience** | Choose age groups (e.g. 13+ or Everyone as applicable) |
 | **News apps** | No |
-| **Data safety** | See `STORE_LISTING.md` — lookups go to dictionary APIs; vocab stays on device; no ads; no account |
+| **Data safety** | See `STORE_LISTING.md` — account email/name via Firebase; signup analytics in Google Sheet; vocab on device; dictionary API lookups; no ads |
 | **Government apps** | No |
 
 ### 3. Store listing graphics & text

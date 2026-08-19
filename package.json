@@ -13,11 +13,13 @@
     "mobile:run": "npm run mobile:sync && npx cap run android"
   },
   "dependencies": {
+    "@capacitor-firebase/authentication": "^8.4.0",
     "@capacitor/android": "^8.4.2",
     "@capacitor/app": "^8.1.0",
     "@capacitor/core": "^8.4.2",
     "@capacitor/keyboard": "^8.0.5",
     "@capacitor/status-bar": "^8.0.2",
+    "firebase": "^12.17.1",
     "lucide-react": "^1.24.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7"

@@ -1,4 +1,4 @@
-import { BookMarked, PencilLine, Search } from 'lucide-react'
+import { BookMarked, LogOut, PencilLine, Search } from 'lucide-react'
 import type { TabId } from '../types'
 
 type NavProps = {
@@ -56,7 +56,13 @@ export function Nav({ active, onChange, vocabCount }: NavProps) {
   )
 }
 
-export function AppHeader() {
+export function AppHeader({
+  userEmail,
+  onSignOut,
+}: {
+  userEmail?: string | null
+  onSignOut?: () => void
+}) {
   return (
     <header
       className="sticky top-0 z-30 border-b border-[var(--line)] bg-[var(--surface)]/90 backdrop-blur-md"
@@ -69,6 +75,24 @@ export function AppHeader() {
           </span>
           <span className="text-sm text-[var(--muted)]">Dictionary</span>
         </div>
+        {onSignOut && (
+          <div className="flex items-center gap-2">
+            {userEmail && (
+              <span className="hidden max-w-[140px] truncate text-xs text-[var(--muted)] sm:inline">
+                {userEmail}
+              </span>
+            )}
+            <button
+              type="button"
+              onClick={onSignOut}
+              className="inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-xs font-semibold text-[var(--muted)] transition hover:bg-[var(--bg)] hover:text-[var(--ink)]"
+              aria-label="Sign out"
+            >
+              <LogOut className="size-3.5" aria-hidden />
+              Sign out
+            </button>
+          </div>
+        )}
       </div>
     </header>
   )
