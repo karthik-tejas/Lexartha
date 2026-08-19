@@ -40,4 +40,4 @@ export type RewriteResult = {
   replacements: Array<{ from: string; to: string }>
 }
 
-export type TabId = 'lookup' | 'vocab' | 'rewrite'
+export type TabId = 'lookup' | 'vocab' | 'rewrite' | 'profile'

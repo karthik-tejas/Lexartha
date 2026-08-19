@@ -97,7 +97,7 @@ export function AuthScreen({ onSignedIn }: AuthScreenProps) {
                 type="button"
                 disabled={!configured || busy !== null}
                 onClick={() => void handleGoogle()}
-                className="mt-6 flex w-full items-center justify-center gap-3 rounded-xl border border-[var(--line)] bg-white px-4 py-3 text-sm font-semibold text-[var(--ink)] transition hover:bg-[var(--bg)] disabled:cursor-not-allowed disabled:opacity-50"
+                className="mt-6 flex w-full items-center justify-center gap-3 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-4 py-3 text-sm font-semibold text-[var(--ink)] transition hover:bg-[var(--bg)] disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {busy === 'google' ? (
                   <Loader2 className="size-5 animate-spin" aria-hidden />

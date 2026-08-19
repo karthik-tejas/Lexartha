@@ -3,9 +3,11 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import { initAuthListeners } from './lib/auth'
-import { initNativeShell } from './lib/native'
+import { initNativeShell, syncNativeChrome } from './lib/native'
+import { initTheme } from './lib/theme'
 
-void initNativeShell()
+const theme = initTheme()
+void initNativeShell().then(() => syncNativeChrome(theme))
 void initAuthListeners()
 
 createRoot(document.getElementById('root')!).render(
