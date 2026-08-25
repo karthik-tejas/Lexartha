@@ -54,7 +54,7 @@
   <body>
     <main>
       <h1>Privacy Policy</h1>
-      <p class="meta">LexArtha · Effective date: 15 July 2026</p>
+      <p class="meta">LexArtha · Effective date: 19 August 2026</p>
       <hr />
 
       <p>
@@ -63,28 +63,44 @@
         handles and how it is used.
       </p>
 
-      <h2>1. Information we collect</h2>
+      <h2>1. Account required</h2>
       <p>
-        LexArtha does <strong>not</strong> require you to create an account and
-        does <strong>not</strong> collect personal identity information such as
-        your name, email address, or phone number.
+        LexArtha requires you to sign in before using the App. You may sign in
+        with Google or with an email magic link (passwordless email sign-in).
       </p>
+
+      <h2>2. Information we collect</h2>
       <ul>
+        <li>
+          <strong>Account information:</strong> email address, display name (if
+          provided by Google), a Firebase user ID, sign-in provider (Google or
+          email), signup timestamp, device platform, and app version. This is
+          used to create your account and measure onboarding.
+        </li>
+        <li>
+          <strong>Onboarding analytics:</strong> when you first sign up, a
+          record of the account information above is appended to a Google Sheet
+          operated by the developer for signup analysis. Existing users are not
+          logged again on each app open.
+        </li>
         <li>
           <strong>Vocabulary you save</strong> (words, idioms, meanings, and
           example sentences you choose to keep) is stored
-          <strong>only on your device</strong>.
+          <strong>only on your device</strong>. It is not uploaded to our
+          servers in the current version of the App.
         </li>
         <li>
           <strong>Search queries</strong> you type (words or idioms) are sent to
           third-party dictionary services over the internet to retrieve
           definitions and examples. These queries are not stored by LexArtha on
-          our servers (LexArtha does not operate its own backend for this App).
+          our servers.
         </li>
       </ul>
 
-      <h2>2. How information is used</h2>
+      <h2>3. How information is used</h2>
       <ul>
+        <li>Authentication and account access to the App.</li>
+        <li>Measuring how many users sign up and onboard to LexArtha.</li>
         <li>On-device vocabulary storage powers My Vocab and Rewrite features.</li>
         <li>
           Search queries are used solely to fetch dictionary meanings and
@@ -92,50 +108,77 @@
         </li>
       </ul>
 
-      <h2>3. Third-party services</h2>
-      <p>
-        When you look up a word or idiom, the App may contact one or more of the
-        following free dictionary sources:
-      </p>
+      <h2>4. Third-party services</h2>
+      <p>The App uses the following third-party services:</p>
       <ul>
-        <li>Free Dictionary API (dictionaryapi.dev)</li>
-        <li>Wiktionary (en.wiktionary.org)</li>
-        <li>Datamuse (api.datamuse.com)</li>
+        <li>
+          <strong>Firebase Authentication</strong> (Google) — sign-in with
+          Google and email link.
+        </li>
+        <li>
+          <strong>Google Sheets</strong> — signup analytics log (developer-owned
+          spreadsheet).
+        </li>
+        <li>
+          Dictionary sources when you look up words:
+          Free Dictionary API (dictionaryapi.dev), Wiktionary
+          (en.wiktionary.org), and Datamuse (api.datamuse.com).
+        </li>
       </ul>
       <p>
-        Those services may process the search text you submit according to their
-        own privacy practices. LexArtha does not sell your data and does not use
-        advertising SDKs in the App.
+        Those services process data according to their own privacy practices.
+        LexArtha does not sell your data and does not use advertising SDKs in
+        the App.
       </p>
 
-      <h2>4. Data storage &amp; security</h2>
+      <h2>5. Data storage &amp; security</h2>
+      <ul>
+        <li>
+          Account credentials and sessions are managed by Firebase Authentication.
+        </li>
+        <li>
+          Signup analytics rows are stored in a Google Sheet accessible to the
+          developer.
+        </li>
+        <li>
+          Saved vocabulary is stored locally on your device (WebView/local
+          storage). Clearing app data or uninstalling the App removes local
+          vocabulary from your device.
+        </li>
+        <li>Data is transmitted over HTTPS where applicable.</li>
+      </ul>
+
+      <h2>6. Data deletion</h2>
       <p>
-        Saved vocabulary is stored locally using on-device storage
-        (WebView/local storage). Clearing app data or uninstalling the App
-        removes this information from your device.
+        To delete locally saved vocabulary, use <strong>Clear all</strong> in
+        My Vocab or clear the App’s data in your device settings. To request
+        deletion of your account or signup analytics record, email the developer
+        (see Contact below).
       </p>
 
-      <h2>5. Children’s privacy</h2>
+      <h2>7. Children’s privacy</h2>
       <p>
-        The App is suitable for a general audience and does not knowingly
-        collect personal information from children. No account or profile is
-        created.
+        The App is suitable for a general audience. We do not knowingly collect
+        personal information from children beyond what is needed for sign-in.
+        If you believe a child has provided information without appropriate
+        consent, contact us to request deletion.
       </p>
 
-      <h2>6. Permissions</h2>
+      <h2>8. Permissions</h2>
       <p>
-        LexArtha requests the <strong>Internet</strong> permission so it can look
-        up word and idiom definitions. No contacts, location, camera,
-        microphone, or storage permissions are required for core features.
+        LexArtha requests the <strong>Internet</strong> permission so it can
+        sign you in, log onboarding analytics, and look up word and idiom
+        definitions. No contacts, location, camera, microphone, or SMS
+        permissions are required.
       </p>
 
-      <h2>7. Changes to this policy</h2>
+      <h2>9. Changes to this policy</h2>
       <p>
         We may update this Privacy Policy from time to time. The effective date
         at the top of this page will be revised when changes are made.
       </p>
 
-      <h2>8. Contact</h2>
+      <h2>10. Contact</h2>
       <p>
         If you have questions about this Privacy Policy or LexArtha, contact the
         developer at:
