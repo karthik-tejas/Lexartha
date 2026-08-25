@@ -2,8 +2,6 @@
 
 Copy/paste these into Play Console → Store listing.
 
-Replace placeholders in brackets before publishing.
-
 ---
 
 ## App name
@@ -21,6 +19,9 @@ Character count tip: keep under 80
 ```
 LexArtha is your personal dictionary for words, idioms, and expressions.
 
+SIGN IN TO GET STARTED
+Create a free account with Google or email to use LexArtha. Your saved vocabulary stays on your device.
+
 LOOK UP ANYTHING
 Search a word or an idiom like “break the ice” or “piece of cake.” LexArtha finds meanings across free online dictionaries and shows them clearly — grouped by part of speech (noun, verb, adjective, and more).
 
@@ -37,9 +38,7 @@ BUILT FOR LEARNING
 • Words, idioms, and everyday expressions
 • Multiple meanings when a word has more than one sense
 • Clean, focused interface
-• Works offline for your saved vocab (lookups need internet)
-
-Privacy-friendly: LexArtha does not require an account. Your saved vocabulary stays on your phone.
+• Works offline for your saved vocab (lookups and sign-in need internet)
 
 Start building a vocabulary that is actually yours.
 ```
@@ -54,7 +53,7 @@ Education
 dictionary, vocabulary, idioms, english learning, personal dictionary, word meaning, expressions
 ```
 
-## Contact details (you fill in)
+## Contact details
 ```
 Email: karthikvenkatesh.212@gmail.com
 Website: https://github.com/karthik-tejas/Lexartha
@@ -68,25 +67,30 @@ Privacy policy URL: https://karthik-tejas.github.io/Lexartha/privacy-policy.html
 - No in-app purchases (unless you add later)
 - No location sharing
 - Target audience: 3+ / Everyone (or as questionnaire guides)
+- Account required: Yes (Google or email sign-in)
 
 ## Data safety form — suggested answers
 | Question | Answer |
 |----------|--------|
-| Collects user data? | No personal identifiers collected by LexArtha |
-| Shares data with third parties? | Search queries are sent to dictionary APIs to fetch definitions (ephemeral for the lookup). No advertising share. |
+| Collects user data? | **Yes** |
+| Account required? | **Yes** — Google or email sign-in |
+| Personal info collected | **Email address**, **Name** (optional, from Google profile) |
+| Other data | App info: user IDs (Firebase UID), sign-in provider, platform, app version at signup |
+| Purpose | Account management, analytics (onboarding/signup counts) |
+| Shares data with third parties? | Search queries sent to dictionary APIs (ephemeral). Authentication handled by Firebase/Google. Signup analytics stored in developer Google Sheet. **No advertising share.** |
 | Data encrypted in transit? | Yes (HTTPS) |
-| Users can request deletion? | Yes — clear My Vocab in-app or clear app data / uninstall |
-| Data collected types | App activity: search terms processed by third-party dictionary APIs for functionality |
+| Users can request deletion? | Yes — email developer to delete account/analytics row; clear My Vocab in-app or clear app data for local vocab |
 | On-device storage | Vocabulary entries stored locally only |
-| Account required? | No |
 | Ads? | No |
 | Purchase history? | No |
 
-## What’s new (for version 1.0)
+## What's new (for version 1.1)
 ```
-Initial release of LexArtha:
+• Sign in with Google or email to use LexArtha
+• Onboarding analytics to improve the app
 • Look up words, idioms, and expressions
-• Multiple meanings with example sentences
-• My Vocab (save only what you want)
-• Rewrite sentences using your vocab
+• My Vocab and Rewrite features unchanged
 ```
+
+## Authentication setup
+See [play-store/AUTH_SETUP.md](./AUTH_SETUP.md) for Firebase and Google Sheets configuration before publishing this update.

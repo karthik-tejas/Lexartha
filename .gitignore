@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+.env
+android/app/google-services.json
 
 # Android / Capacitor
 android/app/build

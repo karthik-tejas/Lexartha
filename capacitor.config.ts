@@ -11,6 +11,10 @@ const config: CapacitorConfig = {
     allowMixedContent: false,
   },
   plugins: {
+    FirebaseAuthentication: {
+      skipNativeAuth: false,
+      providers: ['google.com'],
+    },
     StatusBar: {
       style: 'LIGHT',
       backgroundColor: '#fafafa',
